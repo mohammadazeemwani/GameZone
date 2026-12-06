@@ -1,0 +1,9 @@
+[book]
+title = "GameZone"
+authors = ["MohammadAzeem"]
+language = "en"
+
+[output.html]
+no-section-label = true
+default-theme = "rust"
+preferred-dark-theme = "rust"
