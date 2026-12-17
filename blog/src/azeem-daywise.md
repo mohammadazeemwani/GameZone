@@ -47,3 +47,8 @@ From there I went on CMake (a build system generator)
 
 And guess today I will be learning CMake from [their tutorials](https://cmake.org/cmake/help/latest/guide/tutorial/index.html)
 
+This CMake Tutorial has 11 Steps. I did 3 steps today. Pretty neat. So I now have somewhat understanding of how CMake works
+
+I headed back to the [SDL wiki](https://wiki.libsdl.org/SDL3/FrontPage) then went to installation and then to [installation with CMake](https://github.com/libsdl-org/SDL/blob/main/docs/INTRO-cmake.md), then I cloned a shallow copy (`--depth 1`) of SDL library and compiled the hello.c rudimentary program. And Wola!
+![SDL library hello.c demo](./assets/sdl-hello.png)
+
