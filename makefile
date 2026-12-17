@@ -9,7 +9,7 @@ help:  ## Display this help
 
 ##@ Blog
 blog-serve: ## Serve blog
-	mdbook serve -n $$(ipconfig getifaddr en0) -p 8080 blog
+	mdbook serve -o -n $$(ipconfig getifaddr en0) -p 8080 blog
 
 blog-build: ## Build blog 
 	mdbook build blog
