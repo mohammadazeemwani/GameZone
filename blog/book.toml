@@ -7,3 +7,4 @@ language = "en"
 no-section-label = true
 default-theme = "rust"
 preferred-dark-theme = "rust"
+git-repository-url = "https://github.com/mohammadazeemwani/GameZone"
