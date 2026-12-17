@@ -24,3 +24,26 @@ Abstractly speaking it goes like:
 
 I guess I will be going in future with the middle way; So that I know of most concepts while having scope to go deep anytime. And with agentic coding these days it is sure that syntax is becoming more and more trivial (not useless) and having wide coverage of concepts is what appears to be the road ahead in the world of software development. 
 
+
+
+## 2026-12-11
+I'm on hunt and asking myself what will I get out of this journey. 
+On one side I am finishing learncpp and I want so bad to move out of these text based programs. To this, it seems, learning the development of games and related concepts will also help me with my other ambitions: browser-engineering, masjidSphere. 
+
+To answer elephant in the room: "AI will take over game development. Soon humans will render useless". 
+> So AI will for sure take over game dev but one thing is sure that the mental models that one gets out of game dev are of immense value.  
+> There is no silver bullet so AI can't always get this right; there will always be defects in the design, configuration, etc.     
+> I say this from a hobbyist perspective; not from a perspective of a person who is going to earn through game dev. Economics are not my expertise.   
+
+Some nice resources I found out: 
+- [https://lazyfoo.net](https://lazyfoo.net)
+- [https://gameprogrammingpatterns.com](https://gameprogrammingpatterns.com/introduction.html)
+
+
+## 2026-12-17
+Ok so I went looking on [https://lazyfoo.net](https://lazyfoo.net) there I found about SDL 
+Then I went on the SDL github repo. 
+From there I went on CMake (a build system generator)
+
+And guess today I will be learning CMake from [their tutorials](https://cmake.org/cmake/help/latest/guide/tutorial/index.html)
+

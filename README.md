@@ -7,4 +7,4 @@
 </picture>
 
 # GameZone
-This repository will contain my learning and development of games and computer science.
+This repository will contain my learning and development w.r.t games and computer science (graphics, etc).
