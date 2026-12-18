@@ -24,6 +24,14 @@ Abstractly speaking it goes like:
 
 I guess I will be going in future with the middle way; So that I know of most concepts while having scope to go deep anytime. And with agentic coding these days it is sure that syntax is becoming more and more trivial (not useless) and having wide coverage of concepts is what appears to be the road ahead in the world of software development. 
 
+I also got the first impression of using [raylib](https://github.com/raysan5/raylib). And here is how it went
+
+<lite-youtube 
+	style="width: clamp(70%, (720px - 100vw) * 1000, 100%); margin: auto;"	
+	videoid="EiV1h5HX8d0" 
+	nocookie 
+	params="rel=0&modestbranding=1&iv_load_policy=3">
+</lite-youtube>
 
 
 ## 2026-12-11
@@ -52,3 +60,12 @@ This CMake Tutorial has 11 Steps. I did 3 steps today. Pretty neat. So I now hav
 I headed back to the [SDL wiki](https://wiki.libsdl.org/SDL3/FrontPage) then went to installation and then to [installation with CMake](https://github.com/libsdl-org/SDL/blob/main/docs/INTRO-cmake.md), then I cloned a shallow copy (`--depth 1`) of SDL library and compiled the hello.c rudimentary program. And Wola!
 ![SDL library hello.c demo](./assets/sdl-hello.png)
 
+Btw [SDL Examples](https://examples.libsdl.org/SDL3/) is also something cool to explore later.
+
+
+## 2026-12-18
+This resource is also cool [computer-graphics-from-scratch](https://gabrielgambetta.com/computer-graphics-from-scratch/index.html). And moreover it is not that huge; its pdf has 188 pages. It appears to be something that can be covered over a weekend. But lets not overestimate ourselves xD, lets just say I will do this till 31 december. 
+
+Today I have read the [introduction](https://gabrielgambetta.com/computer-graphics-from-scratch/00-introduction.html) of it.
+
+Another awesome resource I found to follow just after this book is this [pikuma course](https://pikuma.com/courses/learn-3d-computer-graphics-programming). There are other courses on game dev and CS related that are worthwhile the watch. 
