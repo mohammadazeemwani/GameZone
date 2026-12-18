@@ -20,3 +20,11 @@
 
 {{!-- scripts --}}
 <script type="module" src="{{ path_to_root }}assets/lite-youtube.js"></script>
+<script>
+  (function () {
+    var p = location.pathname;
+    if (!p.endsWith("/") && !p.endsWith(".html")) {
+      history.replaceState(null, "", p + ".html" + location.search + location.hash);
+    }
+  })();
+</script>
